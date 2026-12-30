@@ -14,6 +14,7 @@
  <title>TWIMI Racing — 极速小分队</title>
  <link rel="icon" type="image/svg+xml" href="./art/emblem.svg">
  <link rel="preload" href="./art/twimi.svg" as="image">
+ <link rel="preload" href="./race.css" as="style">
  <link rel="stylesheet" href="./game.css">
 </head>
 <body>
@@ -27,6 +28,45 @@
   <input id="restore" type="file" accept=".json,application/json" hidden>
  </div>
  <noscript>请开启 JavaScript 后再进入赛场。</noscript>
- <script type="module" src="./js/racing-v1.js"></script>
+ <script>
+ (() => {
+   const loader = document.getElementById('loader')
+   const note = loader.querySelector('span')
+   note.setAttribute('role','status')
+   const retry = document.createElement('button')
+   retry.type = 'button'
+   retry.className = 'btn gold'
+   retry.textContent = '重新加载'
+   retry.addEventListener('click', () => location.reload())
+   function offerReload(text) {
+     if (loader.classList.contains('hide') || !loader.querySelector('.load-track')) return
+     note.textContent = text
+     loader.append(retry)
+   }
+   const pending = setTimeout(() => offerReload('网络有点慢，可以继续等或重新加载'), 15000)
+   function start(secondTry) {
+     const app = document.createElement('script')
+     app.type = 'module'
+     app.src = './js/racing-v1.js' + (secondTry ? '?retry=1' : '')
+     app.onload = () => {
+       clearTimeout(pending)
+       if (loader.classList.contains('hide')) retry.remove()
+     }
+     app.onerror = () => {
+       app.remove()
+       if (!secondTry) {
+         note.textContent = '连接中断，正在重新加载赛车…'
+         setTimeout(() => start(true), 1200)
+         return
+       }
+       clearTimeout(pending)
+       offerReload('赛车没能加载，请检查网络后重试')
+       loader.querySelector('.load-track')?.remove()
+     }
+     document.body.append(app)
+   }
+   start(false)
+ })()
+ </script>
 </body>
 </html>
