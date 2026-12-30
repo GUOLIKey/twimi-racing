@@ -1,0 +1,17 @@
+{
+  "name": "TWIMI Racing — 极速小分队",
+  "short_name": "TWIMI Racing",
+  "description": "开上申啾的草莓蛋糕车，和五位伙伴跑完六大主题杯。",
+  "id": "./",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#132e57",
+  "background_color": "#132e57",
+  "icons": [
+    {"src": "./art/icon192.png", "type": "image/png", "sizes": "192x192"},
+    {"src": "./art/icon512.png", "type": "image/png", "sizes": "512x512"}
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+ <meta name="theme-color" content="#132e57">
+ <meta name="mobile-web-app-capable" content="yes">
+ <meta name="apple-mobile-web-app-capable" content="yes">
+ <meta name="apple-mobile-web-app-title" content="TWIMI Racing">
+ <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+ <link rel="apple-touch-icon" href="./art/icon180.png">
+ <link rel="manifest" href="./racing.webmanifest" crossorigin="use-credentials">
+ <meta name="description" content="六位 TWIMI 车手，六大主题杯，二十四条原创赛道。挑战好友般的 AI 对手，收集奖杯，在竞技场玩一局碰碰车。">
+ <title>TWIMI Racing — 极速小分队</title>
+ <link rel="icon" type="image/svg+xml" href="./art/emblem.svg">
+ <link rel="preload" href="./art/twimi.svg" as="image">
+ <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+ <div id="cabinet">
+  <canvas id="stage" aria-label="TWIMI Racing 三维赛场"></canvas>
+  <main id="ui"></main>
+  <aside id="layer"></aside>
+  <div id="shutter" aria-hidden="true"><div id="switch"></div></div>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <div id="loader"><img src="./art/twimi.svg" alt="TWIMI Racing 极速小分队"><div class="load-track"></div><span>车手准备中</span></div>
+  <input id="restore" type="file" accept=".json,application/json" hidden>
+ </div>
+ <noscript>请开启 JavaScript 后再进入赛场。</noscript>
+ <script type="module" src="./js/racing-v1.js"></script>
+</body>
+</html>

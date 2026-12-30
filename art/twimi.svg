@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="524" height="246" viewBox="0 0 524 246" role="img" aria-label="TWIMI Racing 极速小分队">
+ <defs>
+  <linearGradient id="a" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#fff"/><stop offset=".53" stop-color="#e7faff"/><stop offset="1" stop-color="#aad9ff"/></linearGradient>
+  <linearGradient id="b" x2=".09" y2="1"><stop stop-color="#fffba2"/><stop offset=".4" stop-color="#ffdf42"/><stop offset=".41" stop-color="#ffcb22"/><stop offset="1" stop-color="#ff9812"/></linearGradient>
+  <pattern id="tiles" patternUnits="userSpaceOnUse" width="30" height="30" patternTransform="rotate(13)"><path fill="#fff" d="M0 0h30v30H0z"/><path fill="#12284c" d="M0 0h15v15H0zM15 15h15v15H15z"/></pattern>
+  <g id="tw" transform="translate(78 23) skewX(-12)" fill-rule="evenodd">
+   <path d="M0 6Q0 0 7 0H93V26L63 26V82Q63 88 56 88H29V26H0Z"/>
+   <path d="M99 0H133L136 50L151 11Q154 6 159 6H179L192 50L198 0H228L211 79Q209 88 201 88H176L164 51L149 88H121Q113 88 112 80Z"/>
+   <path d="M236 0H270V80Q270 88 262 88H236Z"/>
+   <path d="M280 0H314L331 35L354 0H386V80Q386 88 380 88H355V42L335 70H324L309 42V88H280Z"/>
+   <path d="M396 0H430V81Q430 88 423 88H396Z"/>
+  </g>
+  <g id="rc" transform="translate(97 122) skewX(-13)" fill-rule="evenodd">
+   <path d="M0 0H44Q65 0 65 19Q65 34 51 38L65 60H40L29 42H22V60H0ZM22 15V28H34Q43 28 43 21Q43 15 34 15Z"/>
+   <path d="M65 60L92 0H121L145 60H121L118 51H93L89 60ZM98 37H114L107 17Z"/>
+   <path d="M208 9L198 24Q193 18 182 18Q169 18 169 30Q169 42 182 42Q193 42 199 36L209 51Q200 62 178 62Q145 62 145 30Q145 -2 180 -2Q197 -2 208 9Z"/>
+   <path d="M214 0H236V60H214Z"/>
+   <path d="M244 0H265L290 29V0H311V60H290L265 32V60H244Z"/>
+   <path d="M383 8L373 22Q366 17 355 17Q341 17 341 31Q341 45 355 45Q360 45 365 43V37H352V25H385V54Q375 62 353 62Q318 62 318 31Q318 -2 354 -2Q373 -2 383 8Z"/>
+  </g>
+ </defs>
+ <g transform="translate(-9 12) rotate(-3 267 110)" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#173568" stroke="white" stroke-width="8" d="M74 49L18 46L49 72L9 75L66 99L38 147L72 155L97 196H158L172 224H389L407 198H460L502 115L493 83Z"/>
+  <path fill="#fc4441" d="M28 53L124 61L88 80Z"/><path fill="#ffd12a" d="M25 79L133 82L83 96Z"/>
+  <path fill="url(#tiles)" stroke="#162f5d" stroke-width="6" d="M42 126Q87 113 111 140L91 186Q62 166 27 174ZM454 118Q489 118 514 99L500 151Q482 172 452 170Z"/>
+  <g stroke="#fff" stroke-width="24" transform="translate(0 4)"><use xlink:href="#tw"/><use xlink:href="#rc"/></g>
+  <g stroke="#152d59" stroke-width="17"><use xlink:href="#tw" y="6"/><use xlink:href="#rc" y="7"/><use xlink:href="#tw"/><use xlink:href="#rc"/></g>
+  <use xlink:href="#tw" fill="#4e84cc" y="5" stroke="#152d59" stroke-width="4"/><use xlink:href="#tw" fill="url(#a)" stroke="#152d59" stroke-width="2"/>
+  <use xlink:href="#rc" fill="#f2531a" y="5" stroke="#152d59" stroke-width="4"/><use xlink:href="#rc" fill="url(#b)" stroke="#152d59" stroke-width="2"/>
+  <path fill="#fff" d="M476 39L479 50L492 53L479 56L476 69L472 56L460 53L472 50Z"/>
+  <path fill="#173166" d="M137 194H421L402 225H149Z"/>
+  <path fill="#ffe12e" d="M150 200H181L178 207H147ZM155 211H175L172 217H154ZM390 200H415L411 207H387ZM385 211H406L403 217H382Z"/>
+  <text x="284" y="219" fill="#fff" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft Yahei, sans-serif" font-size="25" font-weight="1000" font-style="italic" letter-spacing="8" stroke="#fff" stroke-width="1">极速小分队</text>
+ </g>
+</svg>
